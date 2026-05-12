@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shantanu Bhadada — Operator · Builder · Growth</title>
+<meta name="description" content="Growth-focused operator who builds AI systems, runs paid channels, and ships 0-to-1. Founder's Office at Cityfurnish.">
+<meta property="og:title" content="Shantanu Bhadada">
+<meta property="og:description" content="Operator. Builder. The person companies call when the brief is 'make this work' and the timeline is now.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28' font-family='serif' fill='%23C41230'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#F5F4F0;--bg2:#EDECE8;--bg3:#E6E4DF;
+  --ink:#0C0B0A;--ink2:#1E1C1A;
+  --red:#C41230;--red2:#D9253A;--redk:rgba(196,18,48,.07);
+  --grey:#5A5856;--grey2:#8A8784;--grey3:#B8B5B0;
+  --border:rgba(12,11,10,.1);--border2:rgba(12,11,10,.18);
+  --dark:#0E0D0C;--dark2:#1A1917;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--bg);color:var(--ink);font-family:'Outfit',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* ── TEXTURE (dot grid on light bg) ── */
+.tex{
+  background-image:radial-gradient(circle,rgba(12,11,10,.05) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+
+/* ── SECTION SEPARATORS ── */
+/* Replace heavy gradients with a refined thin-line accent */
+.sec-sep-dark{height:2px;background:linear-gradient(to right,transparent 0%,rgba(196,18,48,.18) 30%,rgba(196,18,48,.35) 50%,rgba(196,18,48,.18) 70%,transparent 100%);display:block}
+.sec-sep-light{height:1px;background:linear-gradient(to right,transparent 0%,rgba(12,11,10,.08) 30%,rgba(12,11,10,.16) 50%,rgba(12,11,10,.08) 70%,transparent 100%);display:block}
+/* Glow edge on dark sections for depth */
+#journey{box-shadow:0 -1px 0 rgba(255,255,255,.04),0 1px 0 rgba(255,255,255,.04)}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:900;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 52px;background:rgba(245,244,240,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(12,11,10,.07);transition:all .3s}
+.n-logo{font-family:'DM Serif Display',serif;font-size:21px;font-style:italic;color:var(--red);text-decoration:none;letter-spacing:-.5px}
+.n-links{display:flex;gap:32px;list-style:none}
+.n-links a{font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--grey2);text-decoration:none;transition:color .2s}
+.n-links a:hover,.n-links a.active{color:var(--ink)}
+.n-cta{color:var(--red)!important}
+
+/* ── HERO ── */
+#hero{min-height:100vh;display:grid;grid-template-columns:1fr 260px 300px;align-items:stretch;gap:0;padding:0 52px;column-gap:0}
+#hero>div:first-child{display:flex;flex-direction:column;justify-content:center;padding:120px 0 100px}
+.h-photo-col{display:flex;align-items:flex-end;justify-content:center;overflow:hidden;padding:0}
+.h-photo{width:100%;height:100%;display:block;mix-blend-mode:multiply;object-fit:contain;object-position:bottom center}
+.hero-r{justify-content:center}
+.h-eyebrow{font-size:9px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;margin-bottom:28px}
+.h-eyebrow::before{content:'';width:22px;height:1px;background:var(--red)}
+.h-name{font-family:'DM Serif Display',serif;font-size:clamp(68px,9.5vw,130px);font-style:italic;color:var(--ink);line-height:.9;letter-spacing:-3px;margin-bottom:36px}
+.h-name span{color:var(--red)}
+.h-usp{font-size:clamp(14px,1.5vw,18px);color:var(--grey);line-height:1.75;max-width:520px;margin-bottom:44px}
+.h-usp strong{color:var(--ink);font-weight:600}
+.h-btns{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn-red{display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;padding:13px 26px;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--red);transition:all .22s}
+.btn-red:hover{background:var(--red2);border-color:var(--red2);box-shadow:0 6px 24px rgba(196,18,48,.28)}
+.btn-outline{display:inline-flex;align-items:center;gap:9px;background:transparent;color:var(--ink);padding:13px 26px;font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--border2);transition:all .22s}
+.btn-outline:hover{border-color:var(--ink);box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.hero-r{display:flex;flex-direction:column;gap:28px;border-left:1px solid var(--border);padding-left:40px}
+.h-meta-lbl{font-size:8px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--grey3);margin-bottom:5px}
+.h-meta-val{font-size:13px;color:var(--grey);font-weight:500;line-height:1.6}
+.h-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(196,18,48,.22);padding:9px 16px;background:var(--redk)}
+.h-dot{width:6px;height:6px;border-radius:50%;background:var(--red);animation:pulse 2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.75)}}
+.h-badge-t{font-size:10px;font-weight:700;color:var(--red);letter-spacing:.04em}
+
+/* ── MARQUEE ── */
+.mq{background:var(--dark);overflow:hidden;padding:14px 0}
+.mq-t{display:inline-flex;white-space:nowrap;animation:mscroll 42s linear infinite}
+.mq-i{font-size:9px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:rgba(245,244,240,.55);padding:0 26px}
+.mq-sep{color:var(--red);opacity:.7}
+@keyframes mscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── NUMBERS ── */
+#numbers{display:grid;grid-template-columns:repeat(4,1fr)}
+.ncel{padding:64px 44px;border-right:1px solid var(--border);position:relative}
+.ncel:last-child{border-right:none}
+.n-big{font-family:'DM Serif Display',serif;font-size:clamp(44px,5.5vw,76px);font-style:italic;color:var(--red);line-height:1;margin-bottom:10px;letter-spacing:-2px}
+.n-lbl{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);line-height:1.65}
+.n-sub{font-size:9px;color:var(--grey3);margin-top:6px;font-weight:500;letter-spacing:.04em}
+
+/* ── SHARED HEADERS ── */
+.s-ey{font-size:9px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.s-ey::before{content:'';width:20px;height:1px;background:var(--red)}
+.s-ttl{font-family:'DM Serif Display',serif;font-size:clamp(40px,5.5vw,76px);font-style:italic;line-height:.92;letter-spacing:-2px;margin-bottom:52px;color:var(--ink)}
+.s-ttl em{color:var(--red);font-style:italic}
+
+/* ── CAPABILITIES ── */
+#caps{padding:96px 52px;background:var(--bg)}
+.caps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border)}
+.cap{background:var(--bg);padding:36px 26px;min-height:310px;transition:background .25s,transform .25s,box-shadow .25s;cursor:default}
+.cap:hover{background:#fff;transform:translateY(-5px);box-shadow:0 12px 40px rgba(0,0,0,.08),0 0 0 1px rgba(196,18,48,.06)}
+.cap-h{font-size:8px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:14px;padding-bottom:10px;border-bottom:1.5px solid var(--red)}
+.pills{display:flex;flex-wrap:wrap;gap:5px}
+.pill{font-size:11px;font-weight:500;color:var(--ink);background:var(--bg2);border:1px solid var(--border);padding:5px 11px;letter-spacing:.01em;cursor:default;transition:all .2s}
+.pill:hover{background:var(--red);color:#fff;border-color:var(--red)}
+
+/* ── PROJECTS ── */
+#projects{padding:96px 0 0;background:var(--bg)}
+.proj-hd{padding:0 52px 52px}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin:0 52px 96px}
+.pc{background:var(--bg);padding:40px 34px;position:relative;overflow:hidden;cursor:pointer;transition:background .25s,transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s;border-top:2px solid transparent;display:flex;flex-direction:column;min-height:270px}
+.pc:hover{background:#fff;border-top-color:var(--red);transform:translateY(-6px);box-shadow:0 20px 52px rgba(196,18,48,.1),0 6px 20px rgba(0,0,0,.07)}
+.pc-n{font-family:'DM Serif Display',serif;font-size:80px;font-style:italic;color:rgba(12,11,10,.03);line-height:1;position:absolute;top:8px;right:18px;user-select:none;transition:color .3s;pointer-events:none}
+.pc:hover .pc-n{color:rgba(196,18,48,.05)}
+.pc-tag{font-size:8px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--grey3);margin-bottom:13px}
+.pc-title{font-family:'DM Serif Display',serif;font-size:21px;color:var(--ink);line-height:1.15;margin-bottom:10px;position:relative;z-index:1}
+.pc-line{font-size:12px;color:var(--grey);line-height:1.75;flex:1;position:relative;z-index:1}
+.pc-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:16px}
+.pc-chip{font-size:8px;color:var(--grey2);border:1px solid var(--border);padding:3px 8px;letter-spacing:.05em;text-transform:uppercase;transition:all .2s}
+.pc:hover .pc-chip{border-color:rgba(196,18,48,.18);color:var(--red)}
+
+/* ── VALUE PROPS ── */
+#value{background:#fff}
+.val-hd{padding:80px 52px 0}
+.val-strip{display:grid;grid-template-columns:120px 1fr;transition:background .25s}
+.val-strip:hover{background:var(--bg)}
+.vs-num{padding:52px 36px;border-right:1px solid var(--border);display:flex;align-items:flex-start}
+.vsn{font-family:'DM Serif Display',serif;font-size:64px;font-style:italic;color:rgba(196,18,48,.07);line-height:1}
+.vs-body{padding:52px 60px}
+.vsb-t{font-family:'DM Serif Display',serif;font-size:clamp(22px,2.4vw,34px);color:var(--ink);margin-bottom:12px;line-height:1.1}
+.vsb-x{font-size:13.5px;color:var(--grey);line-height:1.9;max-width:640px}
+.vsb-x strong{color:var(--ink);font-weight:600}
+
+/* ── JOURNEY (HORIZONTAL) ── */
+#journey{padding:96px 0 80px;background:var(--dark);overflow:hidden}
+.j-inner{padding:0 52px}
+#journey .s-ey{color:var(--red)}
+#journey .s-ey::before{background:var(--red)}
+#journey .s-ttl{color:#F5F4F0;margin-bottom:60px}
+.j-scroll{overflow-x:auto;-ms-overflow-style:none;scrollbar-width:none;padding:0 52px 16px}
+.j-scroll::-webkit-scrollbar{display:none}
+.j-track{display:inline-flex;align-items:flex-start;position:relative;min-width:max-content}
+.j-line{position:absolute;top:10px;left:0;right:0;height:1px;background:rgba(245,244,240,.08);z-index:0}
+.j-node{position:relative;z-index:1;width:220px;display:flex;flex-direction:column}
+.j-node:last-child{width:200px}
+.j-dot-wrap{display:flex;align-items:center;margin-bottom:22px}
+.j-dot{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(245,244,240,.18);background:var(--dark);flex-shrink:0;transition:all .3s}
+.j-connector{flex:1;height:1px;background:rgba(245,244,240,.08)}
+.j-node:last-child .j-connector{display:none}
+.j-node:hover .j-dot{border-color:var(--red);background:var(--red);box-shadow:0 0 14px rgba(196,18,48,.5)}
+.j-yr{font-family:'DM Serif Display',serif;font-size:12px;font-style:italic;color:rgba(196,18,48,.75);margin-bottom:5px}
+.j-co{font-size:12px;font-weight:700;color:#F5F4F0;margin-bottom:6px;letter-spacing:-.01em}
+.j-desc{font-size:11px;color:rgba(245,244,240,.38);line-height:1.7;max-width:180px}
+
+/* ── CHAPTER NAV ── */
+.chnav{position:sticky;top:60px;z-index:200;background:rgba(14,13,12,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.05);padding:0 52px;height:42px;display:flex;align-items:center;gap:2px;overflow-x:auto;-ms-overflow-style:none;scrollbar-width:none}
+.chnav::-webkit-scrollbar{display:none}
+.cn{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(245,244,240,.28);text-decoration:none;padding:4px 11px;white-space:nowrap;transition:all .2s;border:1px solid transparent}
+.cn:hover,.cn.act{color:#F5F4F0;border-color:rgba(196,18,48,.22);background:rgba(196,18,48,.05)}
+.cn-div{width:1px;height:9px;background:rgba(255,255,255,.07);margin:0 3px;flex-shrink:0}
+
+/* ── CHAPTERS ── */
+.chap{padding:80px 52px;scroll-margin-top:102px;position:relative;overflow:hidden}
+.chap:nth-child(odd){background:var(--dark)}
+.chap:nth-child(even){background:var(--dark2)}
+.ch-meta{display:flex;align-items:center;gap:9px;margin-bottom:13px}
+.ch-ntag{font-size:8px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:rgba(196,151,58,.65)}
+.ch-ytag{font-size:8px;color:rgba(245,244,240,.22);border:1px solid rgba(245,244,240,.07);padding:2px 8px}
+.ch-bg{font-family:'DM Serif Display',serif;font-size:180px;font-style:italic;color:rgba(245,244,240,.02);line-height:1;position:absolute;right:52px;top:16px;pointer-events:none;user-select:none}
+.ch-h{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.8vw,50px);color:#F5F4F0;letter-spacing:-.5px;margin-bottom:12px;line-height:1.08}
+.ch-hook{font-size:13.5px;color:rgba(245,244,240,.45);font-style:italic;margin-bottom:44px;line-height:1.75;max-width:600px;padding-left:16px;border-left:2px solid var(--red)}
+.ch-2{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.ch-body{font-size:13px;color:rgba(245,244,240,.55);line-height:1.95}
+.ch-body p{margin-bottom:16px}
+.ch-body p:last-child{margin:0}
+.ch-body strong{color:#F5F4F0;font-weight:600}
+.ch-q{margin:32px 0;padding:20px 28px 20px 32px;border-left:2px solid var(--red);font-family:'DM Serif Display',serif;font-size:16px;font-style:italic;color:rgba(245,244,240,.52);line-height:1.65;background:rgba(196,18,48,.03)}
+.ch-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:24px}
+.cc{padding:18px 16px;border:1px solid rgba(245,244,240,.05);transition:all .25s}
+.cc:hover{border-color:rgba(196,18,48,.2);background:rgba(196,18,48,.03);transform:translateY(-2px)}
+.cc-t{font-size:7px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(196,151,58,.6);margin-bottom:6px}
+.cc-x{font-size:12px;color:rgba(245,244,240,.45);line-height:1.6}
+
+/* Chapter image styles */
+.ch-img-duo{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:24px}
+.ch-img-duo img{width:100%;height:210px;object-fit:cover;display:block;filter:grayscale(.08) contrast(1.04);transition:filter .4s}
+.ch-img-duo img:hover{filter:grayscale(0) contrast(1.06)}
+.ch-img-single{width:100%;height:280px;object-fit:cover;display:block;filter:grayscale(.08) contrast(1.04);margin-bottom:24px;transition:filter .4s}
+.ch-img-single:hover{filter:grayscale(0)}
+.ch-video-wrap{margin-bottom:24px;position:relative;overflow:hidden}
+.ch-video-wrap video{width:100%;max-height:280px;object-fit:cover;display:block}
+.ch-img-trio{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:24px}
+.ch-img-trio .span2{grid-column:1/-1}
+.ch-img-trio img{width:100%;object-fit:cover;display:block;filter:grayscale(.08) contrast(1.03);transition:filter .4s}
+.ch-img-trio img:hover{filter:grayscale(0)}
+.ch-img-trio .span2 img{height:200px}
+.ch-img-trio img:not(.span2 img){height:170px}
+.ch-ph{width:100%;height:240px;background:rgba(245,244,240,.02);border:1px dashed rgba(245,244,240,.07);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.ch-ph-t{font-size:8px;color:rgba(245,244,240,.15);letter-spacing:.1em;text-transform:uppercase}
+
+/* ── LEARNING ── */
+#learning{padding:96px 52px;background:var(--bg)}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:44px}
+.cert{background:var(--bg);padding:32px 26px;transition:background .2s,transform .25s,box-shadow .25s}
+.cert:hover{background:#fff;transform:translateY(-4px);box-shadow:0 10px 32px rgba(0,0,0,.07)}
+.cert-co{font-size:8px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.cert-n{font-family:'DM Serif Display',serif;font-size:17px;color:var(--ink);line-height:1.45}
+
+/* ── IN PROGRESS ── */
+#prog{padding:96px 52px;background:#fff}
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:52px}
+.pg{background:#fff;padding:40px 32px;border-top:2px solid transparent;transition:border-color .25s,transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.pg:hover{border-top-color:var(--red);transform:translateY(-6px);box-shadow:0 16px 44px rgba(196,18,48,.09),0 4px 16px rgba(0,0,0,.05)}
+.pg-icon{font-size:26px;margin-bottom:16px;display:block}
+.pg-status{display:inline-flex;align-items:center;gap:7px;font-size:8px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:13px}
+.pg-dot{width:5px;height:5px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+.pg-tag{font-size:8px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--grey3);margin-bottom:9px}
+.pg-title{font-family:'DM Serif Display',serif;font-size:23px;color:var(--ink);line-height:1.15;margin-bottom:12px}
+.pg-desc{font-size:12px;color:var(--grey);line-height:1.8}
+.pg-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.pg-pill{font-size:9px;font-weight:600;color:var(--grey2);border:1px solid var(--border);padding:3px 9px;letter-spacing:.03em;transition:all .2s}
+.pg:hover .pg-pill{border-color:rgba(196,18,48,.18);color:var(--red)}
+
+/* ── ECOSYSTEM ── */
+#eco{padding:96px 52px;background:var(--bg2)}
+.eco-2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin-top:52px}
+.eco-col{background:var(--bg2);padding:44px 40px}
+.eco-hd{font-size:8px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--grey3);margin-bottom:28px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+.logo-row{display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+.co-lg{height:26px;width:auto;opacity:.5;filter:grayscale(1) brightness(.8);transition:all .35s;flex-shrink:0}
+.co-lg:hover{opacity:.9;filter:grayscale(0) brightness(1);transform:scale(1.05)}
+.tl-lg{height:20px;width:auto;opacity:.45;filter:grayscale(1) brightness(.8);transition:all .35s;flex-shrink:0}
+.tl-lg:hover{opacity:.85;filter:grayscale(0) brightness(1);transform:scale(1.05)}
+
+/* ── PHOTO GALLERY ── */
+#gallery{background:var(--dark);padding:64px 0 0;overflow:hidden}
+.gl-hd{padding:0 52px 36px;display:flex;align-items:baseline;gap:16px}
+.gl-label{font-size:9px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:rgba(245,244,240,.28)}
+.gl-title{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,44px);font-style:italic;color:rgba(245,244,240,.88);line-height:1}
+.gl-scroll{display:flex;gap:3px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:0;cursor:grab}
+.gl-scroll:active{cursor:grabbing}
+.gl-scroll::-webkit-scrollbar{display:none}
+.gl-scroll{-ms-overflow-style:none;scrollbar-width:none}
+.gl-item{flex:0 0 auto;scroll-snap-align:start;overflow:hidden;position:relative}
+.gl-item img{height:420px;width:auto;display:block;object-fit:cover;filter:grayscale(.15);transition:filter .4s,transform .5s cubic-bezier(.22,1,.36,1)}
+.gl-item:hover img{filter:grayscale(0);transform:scale(1.03)}
+.gl-fade{background:linear-gradient(to right,transparent 0%,var(--dark) 100%);width:80px;height:100%;position:absolute;right:0;top:0;pointer-events:none}
+
+/* ── FOOTER ── */
+footer{background:var(--dark)}
+.f-top{padding:80px 52px 48px}
+.f-hl{font-family:'DM Serif Display',serif;font-size:clamp(44px,7vw,96px);font-style:italic;color:#F5F4F0;line-height:.92;letter-spacing:-2px}
+.f-hl span{color:var(--red)}
+.f-box{background:var(--red);padding:48px 52px}
+.f-row{display:flex;gap:52px;flex-wrap:wrap}
+.f-item .f-lbl{font-size:8px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:5px}
+.f-val{font-size:13px;color:#fff;text-decoration:none;font-weight:500;transition:opacity .2s;display:block}
+.f-val:hover{opacity:.65}
+.f-btm{padding:20px 52px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(245,244,240,.05)}
+.f-cp{font-size:9px;color:rgba(245,244,240,.18);letter-spacing:.12em;text-transform:uppercase}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  nav,#hero,.proj-hd,.proj-grid,#caps,#value .val-hd,#eco,#learning,#prog,.j-inner,.j-scroll,.chnav,.chap,footer>div{padding-left:32px;padding-right:32px}
+  .proj-grid{margin:0 32px 80px}
+  #hero{grid-template-columns:1fr}
+  #hero>div:first-child{padding:100px 0 80px}
+  .hero-r{display:none}
+  .h-photo-col{display:none}
+  #numbers{grid-template-columns:1fr 1fr}
+  .ncel{border-bottom:1px solid var(--border)}
+  .caps-grid{grid-template-columns:repeat(3,1fr)}
+  .eco-2{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  nav{padding:0 20px}
+  #hero,.proj-hd,.proj-grid,#caps,#value .val-hd,.vs-body,#eco,#learning,#prog,.j-scroll,.chnav,.chap,footer>div{padding-left:20px;padding-right:20px}
+  .j-inner{padding:0 20px}
+  .proj-grid{grid-template-columns:1fr 1fr;margin:0 20px 60px}
+  #numbers{grid-template-columns:1fr 1fr}
+  .caps-grid{grid-template-columns:1fr 1fr}
+  .val-strip{grid-template-columns:1fr}
+  .vs-num{display:none}
+  .vs-body{padding:36px 20px}
+  .ch-2{grid-template-columns:1fr}
+  .ch-cards{grid-template-columns:1fr}
+  .ch-img-duo,.ch-img-trio{grid-template-columns:1fr}
+  .ch-img-trio .span2{grid-column:1}
+  .cert-grid,.prog-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .proj-grid{grid-template-columns:1fr}
+  .caps-grid{grid-template-columns:1fr}
+  #numbers{grid-template-columns:1fr}
+  .h-btns{flex-direction:column;align-items:flex-start}
+  .h-name{font-size:clamp(56px,15vw,80px)}
+  .n-links li:nth-child(1),.n-links li:nth-child(3){display:none}
+}
+
+/* ── CHAPTER & CARD LINKS ── */
+.ch-links{display:flex;gap:12px;margin-bottom:36px;flex-wrap:wrap}
+.ch-link{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);text-decoration:none;border:1px solid rgba(196,18,48,.25);padding:6px 14px;transition:all .2s}
+.ch-link:hover{background:var(--red);color:#fff}
+.pc-link{display:inline-block;margin-top:10px;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red);text-decoration:none;border-bottom:1px solid rgba(196,18,48,.3);padding-bottom:1px;transition:all .2s}
+.pc-link:hover{border-bottom-color:var(--red);opacity:.75}
+
+/* ── SCROLL REVEAL (progressive enhancement) ──
+   Elements are fully visible by default.
+   JS adds .will-reveal → hidden until scrolled into view.
+   Safe in all browsers — if JS fails, content is always visible. */
+.will-reveal{opacity:0;transform:translateY(22px);transition:opacity .65s cubic-bezier(.4,0,.2,1),transform .65s cubic-bezier(.4,0,.2,1)}
+.will-reveal.revealed{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="n-logo">SB.</a>
+  <ul class="n-links">
+    <li><a href="#caps">Skills</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#value">Value</a></li>
+    <li><a href="#journey">Story</a></li>
+    <li><a href="#footer" class="n-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ① HERO -->
+<section id="hero" class="tex">
+  <div>
+    <div class="h-eyebrow">Founder's Office · Cityfurnish · Gurugram</div>
+    <h1 class="h-name">Shantanu<br><span>Bhadada.</span></h1>
+    <p class="h-usp">
+      Somewhere between <strong>strategist and builder.</strong> I get genuinely excited by broken things — growth that's stalled, systems that don't exist yet, products that haven't shipped. I figure out what's missing, build it, and stick around until it actually works.
+    </p>
+    <div class="h-btns">
+      <a href="#projects" class="btn-red">See the work
+        <svg width="11" height="11" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </a>
+      <a href="Shantanu_Bhadada_CV.pdf" download class="btn-outline">Download CV</a>
+    </div>
+  </div>
+  <div class="h-photo-col">
+    <img src="hero_selfie.png" class="h-photo" alt="Shantanu Bhadada">
+  </div>
+  <div class="hero-r">
+    <div>
+      <div class="h-meta-lbl">Currently</div>
+      <div class="h-meta-val">Founder's Office<br>Cityfurnish</div>
+    </div>
+    <div>
+      <div class="h-meta-lbl">Location</div>
+      <div class="h-meta-val">Gurugram, India</div>
+    </div>
+    <div>
+      <div class="h-meta-lbl">Education</div>
+      <div class="h-meta-val">BBA Finance &amp; Intl. Business<br>Christ University · 3.4 GPA</div>
+    </div>
+    <div>
+      <div class="h-badge">
+        <span class="h-dot"></span>
+        <span class="h-badge-t">Open to what's next</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sec-sep-dark"></div>
+
+<!-- ② QUALITIES MARQUEE -->
+<div class="mq">
+  <div class="mq-t">
+    <span class="mq-i">Problem Solver</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Growth Operator</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">AI Builder</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">0-to-1 Execution</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Team Leader</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Category Thinker</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Founder's Mindset</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Data-Driven</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Execution-First</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">System Architect</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Hustler</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Full Ownership</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">B2B Operator</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Conversion Obsessed</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Problem Solver</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Growth Operator</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">AI Builder</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">0-to-1 Execution</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Team Leader</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Category Thinker</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Founder's Mindset</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Data-Driven</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Execution-First</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">System Architect</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Hustler</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Full Ownership</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">B2B Operator</span><span class="mq-i mq-sep">✦</span>
+    <span class="mq-i">Conversion Obsessed</span><span class="mq-i mq-sep">✦</span>
+  </div>
+</div>
+
+<div class="sec-sep-dark"></div>
+
+<!-- ③ NUMBERS -->
+<div id="numbers" class="tex">
+  <div class="ncel">
+    <div class="n-big">₹1.25L<sup style="font-size:.35em;vertical-align:super;font-style:normal">+</sup></div>
+    <div class="n-lbl">Revenue Generated<br>in under 30 days</div>
+    <div class="n-sub">ZIOR · Cityfurnish</div>
+  </div>
+  <div class="ncel">
+    <div class="n-big">₹45K<sup style="font-size:.35em;vertical-align:super;font-style:normal">+</sup></div>
+    <div class="n-lbl">Ad Spend Recovered<br>from misattribution</div>
+    <div class="n-sub">Meta Audit</div>
+  </div>
+  <div class="ncel">
+    <div class="n-big">97<span style="font-size:.52em;font-style:normal;letter-spacing:0;vertical-align:baseline">%</span></div>
+    <div class="n-lbl">Model Accuracy<br>Pallet optimisation</div>
+    <div class="n-sub">QvkDeep Foods</div>
+  </div>
+  <div class="ncel">
+    <div class="n-big">8K<sup style="font-size:.35em;vertical-align:super;font-style:normal">+</sup></div>
+    <div class="n-lbl">Students Reached<br>Brand recall +23%</div>
+    <div class="n-sub">MarkMate · SLIKK</div>
+  </div>
+</div>
+
+<!-- ④ CAPABILITIES -->
+<section id="caps" class="tex">
+  <div class="s-ey">Capabilities</div>
+  <h2 class="s-ttl">What I <em>actually</em> do.</h2>
+  <div class="caps-grid">
+    <div class="cap">
+      <div class="cap-h">AI &amp; Automation</div>
+      <div class="pills">
+        <span class="pill">Claude AI</span><span class="pill">AI Agents</span><span class="pill">Prompt Engineering</span><span class="pill">Browser Automation</span><span class="pill">Pipeline Architecture</span><span class="pill">Workflow Design</span><span class="pill">Ad Creative Gen</span><span class="pill">Voice AI</span><span class="pill">Retell AI</span><span class="pill">ElevenLabs</span><span class="pill">Vapi</span><span class="pill">Higgsfield AI</span><span class="pill">Ozonetell</span>
+      </div>
+    </div>
+    <div class="cap">
+      <div class="cap-h">Growth &amp; Marketing</div>
+      <div class="pills">
+        <span class="pill">Meta Ads</span><span class="pill">Google Ads</span><span class="pill">Attribution Analysis</span><span class="pill">GTM Strategy</span><span class="pill">A/B Testing</span><span class="pill">CAC Reduction</span><span class="pill">Influencer Marketing</span><span class="pill">Funnel Optimisation</span><span class="pill">Lead Generation</span><span class="pill">Category Strategy</span><span class="pill">Audience Targeting</span><span class="pill">Market Research</span><span class="pill">Multi-Channel Campaigns</span><span class="pill">CleverTap</span><span class="pill">Sagepilot</span>
+      </div>
+    </div>
+    <div class="cap">
+      <div class="cap-h">Data &amp; Analytics</div>
+      <div class="pills">
+        <span class="pill">SQL</span><span class="pill">Excel</span><span class="pill">Power BI</span><span class="pill">GA4</span><span class="pill">Instagram Graph API</span><span class="pill">Market Intelligence</span><span class="pill">Category Benchmarking</span><span class="pill">CRM Management</span><span class="pill">BigQuery</span><span class="pill">UTM Tracking</span><span class="pill">Data Analysis</span><span class="pill">Competitive Intelligence</span><span class="pill">Microsoft Clarity</span><span class="pill">Heatmap Analysis</span>
+      </div>
+    </div>
+    <div class="cap">
+      <div class="cap-h">Design &amp; Product</div>
+      <div class="pills">
+        <span class="pill">Figma</span><span class="pill">Canva</span><span class="pill">HTML/CSS/JS</span><span class="pill">Shopify</span><span class="pill">UX Audit</span><span class="pill">CRO</span><span class="pill">GitHub Pages</span><span class="pill">Product Catalogue</span><span class="pill">DOM Scripting</span><span class="pill">Landing Page Design</span>
+      </div>
+    </div>
+    <div class="cap">
+      <div class="cap-h">Strategy &amp; Ops</div>
+      <div class="pills">
+        <span class="pill">0-to-1 Execution</span><span class="pill">Inventory Monetisation</span><span class="pill">Financial Storytelling</span><span class="pill">Pitch Decks</span><span class="pill">Process Optimisation</span><span class="pill">Team Leadership</span><span class="pill">B2B Partnerships</span><span class="pill">Communication Design</span><span class="pill">Segmentation Frameworks</span><span class="pill">Investor Relations</span><span class="pill">Pricing Strategy</span><span class="pill">Supply Chain Ops</span><span class="pill">Notion</span><span class="pill">Zoho Desk</span><span class="pill">WhatsApp Business</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ WHAT I'VE BUILT -->
+<section id="projects" class="tex">
+  <div class="proj-hd">
+    <div class="s-ey">Work</div>
+    <h2 class="s-ttl">What I've <em>built.</em></h2>
+  </div>
+  <div class="proj-grid">
+    <div class="pc">
+      <div class="pc-n">01</div>
+      <div class="pc-tag">Cityfurnish · E-commerce · 0-to-1</div>
+      <div class="pc-title">ZIOR — Inventory Monetisation</div>
+      <div class="pc-line">Idle inventory, zero channel. Launched ZIOR on Shopify — full ownership: supply, pricing, ops, and conversion. ₹1.25L in under 30 days. Audited PDP, found 4 friction points, shipped a DOM modifier to fix the purchase flow. UTM-tracked QR inserts on every delivery box.</div>
+      <div class="pc-chips"><span class="pc-chip">Shopify</span><span class="pc-chip">0-to-1</span><span class="pc-chip">CRO</span><span class="pc-chip">UTM Tracking</span><span class="pc-chip">PDP Audit</span><span class="pc-chip">DOM Script</span></div>
+      <a href="https://zior.in" target="_blank" rel="noopener" class="pc-link">Visit zior.in ↗</a>
+    </div>
+    <div class="pc">
+      <div class="pc-n">02</div>
+      <div class="pc-tag">Cityfurnish · Strategy · Investor Relations</div>
+      <div class="pc-title">Series A Investor Deck</div>
+      <div class="pc-line">The data existed. The narrative didn't. Owned the strategic positioning and financial storytelling for a YC-targeted raise — converting messy operational data into a clean, evidence-backed investment story.</div>
+      <div class="pc-chips"><span class="pc-chip">Strategy</span><span class="pc-chip">Pitch Deck</span><span class="pc-chip">Financial Storytelling</span><span class="pc-chip">YC Target</span><span class="pc-chip">Investor Relations</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">03</div>
+      <div class="pc-tag">QvkDeep Foods · Data · Process Automation</div>
+      <div class="pc-title">Pallet Optimisation Model</div>
+      <div class="pc-line">4-day manual process reduced to minutes. 97% accuracy pallet configuration model for Netherlands, Switzerland, and France — weight constraints, dimensional limits, country-specific logistics rules. Also built structured region-wise datasets for market attribution, demand trends, and campaign decision-making across European expansion.</div>
+      <div class="pc-chips"><span class="pc-chip">Data Modelling</span><span class="pc-chip">SQL</span><span class="pc-chip">Process Automation</span><span class="pc-chip">97% Accuracy</span><span class="pc-chip">Category Benchmarking</span><span class="pc-chip">Benelux</span><span class="pc-chip">Regional Datasets</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">04</div>
+      <div class="pc-tag">MarkMate Solutions · Brand · Campus</div>
+      <div class="pc-title">Campus as Media</div>
+      <div class="pc-line">Co-founded a branded water-bottle advertising agency. QR-coded bottles as campus media — 1,000 bottles, 850+ scans, 3,000+ reach per campaign. 17-person team. SLIKK partnership. 23% follower growth. Turned hydration into a conversion channel.</div>
+      <div class="pc-chips"><span class="pc-chip">Water Bottle Advertising</span><span class="pc-chip">QR Marketing</span><span class="pc-chip">Campus Media</span><span class="pc-chip">17-Person Team</span><span class="pc-chip">SLIKK</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">05</div>
+      <div class="pc-tag">Cityfurnish · Performance Marketing</div>
+      <div class="pc-title">Meta &amp; Google Ads Audit</div>
+      <div class="pc-line">Found ₹45K+ in wasted spend across 2 accounts. Corrected 146 broken campaigns. Built a multi-source analytics dashboard — Instagram Graph API + GA4 — tracking creative performance by content type, UTM-tagged influencer ROI, and a systemic last-click attribution gap across the purchase funnel.</div>
+      <div class="pc-chips"><span class="pc-chip">Meta Ads</span><span class="pc-chip">Google Ads</span><span class="pc-chip">Attribution</span><span class="pc-chip">GA4</span><span class="pc-chip">Graph API</span><span class="pc-chip">146 Campaigns</span><span class="pc-chip">Dashboard Build</span><span class="pc-chip">Influencer ROI</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">06</div>
+      <div class="pc-tag">Cityfurnish · AI · Automation</div>
+      <div class="pc-title">Influencer Outreach Pipeline</div>
+      <div class="pc-line">4-channel discovery. 7-gate qualification. DM sequencing and reply detection. Runs every morning without a human touch. Built on Claude AI and browser automation.</div>
+      <div class="pc-chips"><span class="pc-chip">Claude AI</span><span class="pc-chip">Browser Automation</span><span class="pc-chip">4-Channel Discovery</span><span class="pc-chip">7-Gate Qual</span><span class="pc-chip">Zero Human Input</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">07</div>
+      <div class="pc-tag">Cityfurnish · Product · Data</div>
+      <div class="pc-title">Product Catalogue Framework</div>
+      <div class="pc-line">Built the variation data architecture for thousands of furniture SKUs — every size, colour, material, and finish mapped cleanly. Structured for search accuracy, ops efficiency, and conversion. The system that makes the catalogue actually usable.</div>
+      <div class="pc-chips"><span class="pc-chip">SKU Architecture</span><span class="pc-chip">Variation Mapping</span><span class="pc-chip">Product Data</span><span class="pc-chip">E-commerce</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">08</div>
+      <div class="pc-tag">Cityfurnish · BD · Partnerships</div>
+      <div class="pc-title">Partnerships Development</div>
+      <div class="pc-line">Built the partnerships playbook from zero — no brief, no precedent. Scoped and developed across four dimensions: influencer collabs, branding agency tie-ups, bank cashback offers for customer acquisition, and AI automation agency partnerships to scale internal capability. Mapped the network, owned the outreach, built the framework.</div>
+      <div class="pc-chips"><span class="pc-chip">BizDev</span><span class="pc-chip">Influencer Collabs</span><span class="pc-chip">Bank Cashback Offers</span><span class="pc-chip">Agency Tie-ups</span><span class="pc-chip">AI Partnerships</span></div>
+    </div>
+    <div class="pc">
+      <div class="pc-n">09</div>
+      <div class="pc-tag">Cityfurnish · CX · Brand</div>
+      <div class="pc-title">Communication Flow</div>
+      <div class="pc-line">Owned every communication journey across the company — WhatsApp, email, SMS, push notifications, in-app. Wrote the transactional flows, campaign copy, creative briefs, and internal messaging. Built the tone guidelines. One consistent voice across every channel and every stage of the customer lifecycle.</div>
+      <div class="pc-chips"><span class="pc-chip">WhatsApp</span><span class="pc-chip">Email & SMS</span><span class="pc-chip">Push Notifications</span><span class="pc-chip">CX Design</span><span class="pc-chip">Brand Voice</span><span class="pc-chip">CleverTap</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ HONESTLY WHAT YOU'RE GETTING -->
+<section id="value">
+  <div class="val-hd">
+    <div class="s-ey" style="color:var(--red)">Value</div>
+    <h2 class="s-ttl" style="color:var(--ink)">Honestly, what<br>you're <em>getting.</em></h2>
+  </div>
+  <div class="val-strip">
+    <div class="vs-num"><div class="vsn">01</div></div>
+    <div class="vs-body">
+      <div class="vsb-t">The System Builder</div>
+      <div class="vsb-x">Most things that look like effort problems are actually <strong>design problems</strong>. I build automations, AI pipelines, and operational frameworks that keep running after I'm gone. The influencer pipeline, the call analysis AI, the pallet model — all zero-manual-input after day one. I don't just deliver the output. I deliver the machine.</div>
+    </div>
+  </div>
+  <div class="val-strip">
+    <div class="vs-num"><div class="vsn">02</div></div>
+    <div class="vs-body">
+      <div class="vsb-t">The Growth Operator</div>
+      <div class="vsb-x"><strong>Recovered ₹45K+ others missed</strong>, corrected 146 broken campaigns, built outreach systems from zero. I run Meta and Google end-to-end — strategy, execution, attribution, iteration. I manage the teams doing the work, not just the strategy deck. If the number isn't moving, I find out why.</div>
+    </div>
+  </div>
+  <div class="val-strip">
+    <div class="vs-num"><div class="vsn">03</div></div>
+    <div class="vs-body">
+      <div class="vsb-t">The Founder's Mindset</div>
+      <div class="vsb-x"><strong>Two companies started before 21.</strong> Currently inside a founder's office at Cityfurnish. Full ownership means: take the brief, find the real problem, build the fix, own the outcome. No hand-holding. No "that's not my job." No waiting for a sprint. Just delivery.</div>
+    </div>
+  </div>
+  <div class="val-strip">
+    <div class="vs-num"><div class="vsn">04</div></div>
+    <div class="vs-body">
+      <div class="vsb-t">The Design Eye</div>
+      <div class="vsb-x"><strong>4 years Canva, 2 years Figma</strong> — and I built this portfolio. Every report, deck, creative, or landing page I produce is designed for conversion and looks like someone actually cared. I've run full communication flows across a company. The craft matters. I treat it that way.</div>
+    </div>
+  </div>
+</section>
+
+<div class="sec-sep-dark"></div>
+
+<!-- ⑦ HOW I GOT HERE — HORIZONTAL -->
+<section id="journey">
+  <div class="j-inner">
+    <div class="s-ey">Story</div>
+    <h2 class="s-ttl">How I <em>got here.</em></h2>
+  </div>
+  <div class="j-scroll">
+    <div class="j-track">
+      <div class="j-line"></div>
+      <div class="j-node">
+        <div class="j-dot-wrap"><div class="j-dot"></div><div class="j-connector"></div></div>
+        <div class="j-yr">2020</div>
+        <div class="j-co">PLAYMAX</div>
+        <div class="j-desc">Started a gaming venture at 16. Empty Miraj Cinema halls between shows → new revenue channel. First B2B deal, first physical ops.</div>
+      </div>
+      <div class="j-node">
+        <div class="j-dot-wrap"><div class="j-dot"></div><div class="j-connector"></div></div>
+        <div class="j-yr">2022</div>
+        <div class="j-co">Christ University</div>
+        <div class="j-desc">BBA Finance &amp; Intl. Business. Co-founded entrepreneurship club. Built revenue-share model backing 8+ hyperlocal businesses with 30+ student operators.</div>
+      </div>
+      <div class="j-node">
+        <div class="j-dot-wrap"><div class="j-dot"></div><div class="j-connector"></div></div>
+        <div class="j-yr">Dec 2023</div>
+        <div class="j-co">MarkMate Solutions</div>
+        <div class="j-desc">Co-founded campus marketing agency. 17-person team. Christ University &amp; Delhi University. SLIKK partnership. 23% recall lift.</div>
+      </div>
+      <div class="j-node">
+        <div class="j-dot-wrap"><div class="j-dot"></div><div class="j-connector"></div></div>
+        <div class="j-yr">May 2024</div>
+        <div class="j-co">XU Lifestyle</div>
+        <div class="j-desc">First operator role. Built GTM framework, segmentation systems, pitch library, outreach playbooks. Onboarding 22% faster.</div>
+      </div>
+      <div class="j-node">
+        <div class="j-dot-wrap"><div class="j-dot"></div><div class="j-connector"></div></div>
+        <div class="j-yr">May 2025</div>
+        <div class="j-co">QvkDeep Foods</div>
+        <div class="j-desc">Sales &amp; market intelligence. European expansion — Benelux, Switzerland, France. Pallet model: 97% accuracy, 4 days to minutes.</div>
+      </div>
+      <div class="j-node">
+        <div class="j-dot-wrap"><div class="j-dot"></div></div>
+        <div class="j-yr">Dec 2025 —</div>
+        <div class="j-co">Cityfurnish</div>
+        <div class="j-desc">Founder's Office. AI pipelines, ZIOR launch, growth audits, investor decks, UX fixes, catalogue architecture. Everything at once.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTER NAV -->
+<div class="chnav" id="chnav">
+  <a href="#ch1" class="cn" data-ch="ch1">01 · The First Instinct</a><div class="cn-div"></div>
+  <a href="#ch2" class="cn" data-ch="ch2">02 · The People Chapter</a><div class="cn-div"></div>
+  <a href="#ch3" class="cn" data-ch="ch3">03 · First Real Job</a><div class="cn-div"></div>
+  <a href="#ch4" class="cn" data-ch="ch4">04 · The Data Chapter</a><div class="cn-div"></div>
+  <a href="#ch5" class="cn" data-ch="ch5">05 · Founder's Office</a>
+</div>
+
+<!-- ⑧ CHAPTERS -->
+<div id="ch1" class="chap" style="scroll-margin-top:102px">
+  <div class="ch-meta"><span class="ch-ntag">Chapter 01</span><span class="ch-ytag">2020 – 2022</span></div>
+  <div class="ch-bg">01</div>
+  <h3 class="ch-h">The First Instinct</h3>
+  <div class="ch-hook">An empty cinema hall, a PlayStation, and a 16-year-old who couldn't stop asking: "Why is all this space just sitting unused?"</div>
+  <div class="ch-2">
+    <div>
+      <div class="ch-body">
+        <p>At 16, I walked into a Miraj Cinema between screenings and saw empty halls, paid staff, and zero revenue. I pitched running PlayStation gaming sessions during off-peak hours. They said yes.</p>
+        <p><strong>PLAYMAX was born.</strong> Three locations by 18. It wasn't just about gaming — it was about spotting an underutilised asset and building a revenue channel from nothing. The exact same instinct applied at every company since.</p>
+        <p>Revenue wasn't the big win. The education was: B2B negotiation, running physical ops, managing customer experience, and facing down the moment when a location doesn't work out.</p>
+      </div>
+      <div class="ch-q">"The idea isn't the hard part. The next morning — when you have to actually make it work — that's where most people stop."</div>
+      <div class="ch-cards">
+        <div class="cc"><div class="cc-t">Skill Earned</div><div class="cc-x">B2B negotiation, physical ops, customer retention</div></div>
+        <div class="cc"><div class="cc-t">The Lesson</div><div class="cc-x">Execution is the differentiator. Ideas are cheap.</div></div>
+        <div class="cc"><div class="cc-t">What It Became</div><div class="cc-x">Same inventory logic applied to ZIOR in 2025</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="ch-img-trio">
+        <div class="span2"><img src="PLAYMAX/Snapchat-1253723335.jpg" alt="PLAYMAX on the Miraj Cinema screen" style="height:220px;width:100%;object-fit:cover;object-position:center 30%"></div>
+        <img src="PLAYMAX/PicsArt_02-21-09.39.04.jpg" alt="PLAYMAX brand identity" style="height:180px;width:100%;object-fit:cover;object-position:center">
+        <img src="PLAYMAX/Snapchat-269420015.jpg" alt="PS4 FIFA at Miraj Cinema" style="height:180px;width:100%;object-fit:cover">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="ch2" class="chap">
+  <div class="ch-meta"><span class="ch-ntag">Chapter 02</span><span class="ch-ytag">Dec 2023 – Nov 2024</span></div>
+  <div class="ch-bg">02</div>
+  <h3 class="ch-h">The People Chapter</h3>
+  <div class="ch-hook">MarkMate Solutions. A branded water-bottle advertising agency I co-founded at 20. 17 people. The moment I learned that a creative product idea isn't worth anything without the ops to back it.</div>
+  <div class="ch-links"><a href="https://www.instagram.com/markmatesolutions?igsh=YnphMGo0Znhnb3Ru" target="_blank" rel="noopener" class="ch-link">↗ Instagram</a><a href="MARKMATE/MMS CO BROCHURE.pdf" target="_blank" class="ch-link">↗ View Full Brochure</a></div>
+  <div class="ch-2">
+    <div>
+      <div class="ch-body">
+        <p>Co-founded MarkMate during college — a campus marketing company that turned branded water bottles into an advertising medium. 90% of the bottle label was client canvas. A QR code linked directly to the brand's landing page. Students carried the ad, handed it around, and engaged with it for minutes.</p>
+        <p>We ran the first campaign for <strong>Campus Binge</strong>: 1,000 bottles, 2 days, 850+ QR scans, 3,000+ audience reach, <strong>+23% Instagram followers</strong> for the client. Built the pitch, ops, and fulfilment from zero.</p>
+        <p>At peak, <strong>17 people on the team</strong> across operations, client relationships, and distribution. This chapter is where I learned that a creative format means nothing without the execution infrastructure — sourcing, logistics, client management, and team coordination all happening simultaneously.</p>
+      </div>
+      <div class="ch-q">"The product idea was 5 minutes. Making it actually work took everything else."</div>
+      <div class="ch-cards">
+        <div class="cc"><div class="cc-t">Campaign Results</div><div class="cc-x">1,000 bottles · 850+ QR scans · 3,000+ reach</div></div>
+        <div class="cc"><div class="cc-t">Client Impact</div><div class="cc-x">Campus Binge · SLIKK · +23% followers</div></div>
+        <div class="cc"><div class="cc-t">The Lesson</div><div class="cc-x">Creative formats live or die on execution ops</div></div>
+      </div>
+    </div>
+    <div>
+      <img src="MARKMATE/brochure_p1.png" alt="MarkMate Company Brochure" style="width:100%;height:230px;object-fit:cover;object-position:left top;display:block;margin-bottom:4px;border:1px solid rgba(245,244,240,.06)">
+      <div class="ch-video-wrap">
+        <video src="MARKMATE/markmate_intro.mp4" controls preload="none" style="width:100%;max-height:220px;object-fit:cover;display:block"></video>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="ch3" class="chap">
+  <div class="ch-meta"><span class="ch-ntag">Chapter 03</span><span class="ch-ytag">May – Nov 2024</span></div>
+  <div class="ch-bg">03</div>
+  <h3 class="ch-h">The First Real Job</h3>
+  <div class="ch-hook">XU Lifestyle hired me to build a GTM framework. I built it. Measured it. Made it work. And left behind a system that outlasted my contract.</div>
+  <div class="ch-2">
+    <div>
+      <div class="ch-body">
+        <p>First proper operator role — not co-founder, not freelance. Someone hired me to solve a specific growth problem: fix their B2B outreach and reduce onboarding time.</p>
+        <p>Built <strong>targeting and segmentation frameworks</strong>, data-backed pitch decks, messaging scripts, and outreach playbooks. Onboarding time dropped by 22%. The system didn't need me to keep running it.</p>
+        <p>This is where I learned the real difference between delivering work and building leverage — a system that produces outcomes without requiring your constant presence.</p>
+      </div>
+      <div class="ch-q">"The best systems are the ones that keep working after you stop watching."</div>
+    </div>
+    <div>
+      <div class="ch-cards" style="margin-top:0">
+        <div class="cc"><div class="cc-t">Impact</div><div class="cc-x">22% faster client onboarding</div></div>
+        <div class="cc"><div class="cc-t">Deliverables</div><div class="cc-x">GTM system, pitch library, playbooks</div></div>
+        <div class="cc"><div class="cc-t">Skill Earned</div><div class="cc-x">B2B sales systems, funnel design</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="ch4" class="chap">
+  <div class="ch-meta"><span class="ch-ntag">Chapter 04</span><span class="ch-ytag">May – Nov 2025</span></div>
+  <div class="ch-bg">04</div>
+  <h3 class="ch-h">The Data Chapter</h3>
+  <div class="ch-hook">QvkDeep Foods gave me a logistics problem. I gave them a model. 97% accuracy. 4 days reduced to minutes.</div>
+  <div class="ch-2">
+    <div>
+      <div class="ch-body">
+        <p>QvkDeep was expanding into Europe — Benelux, Switzerland, and France. Pallet configurations were a bottleneck: manually done, error-prone, consuming 4 days per market per SKU cycle.</p>
+        <p>Designed and deployed a high-accuracy optimisation model: <strong>97% accuracy, minutes instead of days</strong>. Weight distribution, dimensional constraints, country-specific logistics rules — all handled. Also built structured region-wise datasets for market attribution, demand trends, and campaign decision-making.</p>
+        <p>This project is where I built real SQL and data modelling muscle — not dashboards, but systems that replaced meaningful manual work at scale.</p>
+      </div>
+      <div class="ch-q">"The best automation is the one that makes someone say: I can't believe we used to do this by hand."</div>
+      <div class="ch-cards">
+        <div class="cc"><div class="cc-t">Accuracy</div><div class="cc-x">97% vs ~60% manual estimate rate</div></div>
+        <div class="cc"><div class="cc-t">Time Saved</div><div class="cc-x">4 days per cycle → minutes</div></div>
+        <div class="cc"><div class="cc-t">Markets</div><div class="cc-x">Netherlands, Switzerland, France</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="ch-img-trio">
+        <div class="span2"><img src="QVK/pallet_sheet.png" alt="Pallet Load Calculation Sheet" style="height:200px;width:100%;object-fit:cover;object-position:left top;filter:none;border:1px solid rgba(245,244,240,.06)"></div>
+        <img src="QVK/office_rotated.jpg" alt="QvkDeep Netherlands office" style="height:180px;width:100%;object-fit:cover;object-position:center 20%;filter:grayscale(.05)">
+        <img src="QVK/IMG_5333.jpg" alt="Indian products in European supermarket" style="height:180px;width:100%;object-fit:cover;filter:grayscale(.05)">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="ch5" class="chap">
+  <div class="ch-meta"><span class="ch-ntag">Chapter 05</span><span class="ch-ytag">Dec 2025 – Present</span></div>
+  <div class="ch-bg">05</div>
+  <h3 class="ch-h">Founder's Office</h3>
+  <div class="ch-hook">Cityfurnish. AI pipelines, growth audits, investor decks, UX fixes, ZIOR. Everything at once. That's the job.</div>
+  <div class="ch-links"><a href="https://zior.in" target="_blank" rel="noopener" class="ch-link">↗ zior.in</a></div>
+  <div class="ch-2">
+    <div>
+      <div class="ch-body">
+        <p>The founder's office isn't a role — it's a mandate. Every problem that doesn't fit a department ends up here. I diagnose it and ship.</p>
+        <p>In 5 months: built an <strong>AI influencer pipeline</strong> running daily without human input. Launched <strong>ZIOR</strong> 0-to-₹1.25L in 30 days. Recovered <strong>₹45K+ in Meta attribution errors</strong>. Fixed PDP with a DOM script. Built the Series A deck for a YC-targeted raise. Built the product catalogue variation architecture. Owned every communication journey across the company.</p>
+        <p>The throughline is always the same — <strong>find what's broken, build what fixes it, own the outcome.</strong></p>
+      </div>
+    </div>
+    <div>
+      <div class="ch-img-duo" style="margin-bottom:0">
+        <img src="CITYFURNISH/zior_website.png" alt="ZIOR website" style="height:240px;object-fit:cover;object-position:top left;filter:none;border:1px solid rgba(245,244,240,.06);display:block;width:100%">
+        <img src="img_suit.jpg" alt="Shantanu Bhadada" style="height:240px;object-fit:cover;object-position:center 15%;filter:grayscale(.08);display:block;width:100%">
+      </div>
+      <div class="ch-cards">
+        <div class="cc"><div class="cc-t">5 Months In</div><div class="cc-x">9 shipped projects across AI, growth, data, UX, comms</div></div>
+        <div class="cc"><div class="cc-t">Revenue Impact</div><div class="cc-x">₹1.25L+ created · ₹45K+ recovered</div></div>
+        <div class="cc"><div class="cc-t">Next</div><div class="cc-x">Open to the right problem and the right team</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sec-sep-dark"></div>
+
+<!-- ⑨ LEARNING -->
+<section id="learning" class="tex">
+  <div class="s-ey">Education</div>
+  <h2 class="s-ttl">I learn the way<br>I build — <em>on purpose.</em></h2>
+  <div class="cert-grid">
+    <div class="cert">
+      <div class="cert-co">Udemy · 2026</div>
+      <div class="cert-n">Master Product Management by Actually Building a Product</div>
+    </div>
+    <div class="cert">
+      <div class="cert-co">Udemy · 2025</div>
+      <div class="cert-n">The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero</div>
+    </div>
+    <div class="cert">
+      <div class="cert-co">Christ University · 2022 – 2025</div>
+      <div class="cert-n">BBA Finance &amp; International Business · 3.4 GPA</div>
+    </div>
+  </div>
+</section>
+
+<div class="sec-sep-light"></div>
+
+<!-- ⑩ IN PROGRESS -->
+<section id="prog">
+  <div class="s-ey">In Progress</div>
+  <h2 class="s-ttl">Currently<br><em>learning.</em></h2>
+  <div class="prog-grid">
+    <div class="pg">
+      <span class="pg-icon">🎙️</span>
+      <div class="pg-status"><span class="pg-dot"></span>Active</div>
+      <div class="pg-tag">AI · Voice</div>
+      <div class="pg-title">AI Voice Agent Training</div>
+      <div class="pg-desc">Building conversational voice AI agents — persona design, real-time interruption handling, latency management, and multi-turn dialogue architecture.</div>
+      <div class="pg-pills"><span class="pg-pill">ElevenLabs</span><span class="pg-pill">Retell AI</span><span class="pg-pill">Vapi</span><span class="pg-pill">Voice Pipeline Design</span></div>
+    </div>
+    <div class="pg">
+      <span class="pg-icon">🧠</span>
+      <div class="pg-status"><span class="pg-dot"></span>Active</div>
+      <div class="pg-tag">AI · Systems Thinking</div>
+      <div class="pg-title">Context &amp; Logic Architecture</div>
+      <div class="pg-desc">Designing AI systems that reason correctly under complex constraints — context window management, chain-of-thought structuring, and logic-gate prompt design for reliable agentic output.</div>
+      <div class="pg-pills"><span class="pg-pill">Context Engineering</span><span class="pg-pill">Multi-agent Reasoning</span><span class="pg-pill">Prompt Logic Gates</span><span class="pg-pill">Eval Frameworks</span></div>
+    </div>
+    <div class="pg">
+      <span class="pg-icon">📈</span>
+      <div class="pg-status"><span class="pg-dot"></span>Active</div>
+      <div class="pg-tag">Growth · Marketing</div>
+      <div class="pg-title">Performance Marketing Depth</div>
+      <div class="pg-desc">Going deeper on paid acquisition — Meta Advantage+ campaigns, creative testing frameworks, MER vs ROAS modelling, and ad systems that don't break when budget doubles.</div>
+      <div class="pg-pills"><span class="pg-pill">Meta Advantage+</span><span class="pg-pill">Creative Testing</span><span class="pg-pill">MER Modelling</span><span class="pg-pill">Scaling Frameworks</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="sec-sep-light"></div>
+
+<!-- ⑪ COMPANIES + TOOLS -->
+<section id="eco">
+  <div class="s-ey">Ecosystem</div>
+  <h2 class="s-ttl">Companies &amp; <em>tools.</em></h2>
+  <div class="eco-2">
+    <div class="eco-col">
+      <div class="eco-hd">Companies Worked With</div>
+      <div class="logo-row">
+        <img src="logos/cityfurnish.svg" alt="Cityfurnish" class="co-lg" style="height:24px">
+        <img src="logos/qvk.svg" alt="QvkDeep Foods" class="co-lg" style="height:22px">
+        <img src="logos/xu.svg" alt="XU Lifestyle" class="co-lg" style="height:22px">
+        <img src="logos/markmate.svg" alt="MarkMate" class="co-lg" style="height:20px">
+        <img src="logos/miraj.svg" alt="Miraj Cinemas" class="co-lg" style="height:22px">
+        <img src="logos/slikk.svg" alt="SLIKK" class="co-lg" style="height:22px">
+        <img src="logos/campusbinge.svg" alt="Campus Binge" class="co-lg" style="height:20px">
+        <img src="logos/zior.svg" alt="ZIOR" class="co-lg" style="height:20px">
+      </div>
+    </div>
+    <div class="eco-col">
+      <div class="eco-hd">Tools I Actually Use</div>
+      <div class="logo-row">
+        <img src="logos/figma.svg" alt="Figma" class="tl-lg" style="height:20px">
+        <img src="logos/claude.svg" alt="Claude AI" class="tl-lg" style="height:18px">
+        <img src="logos/bigquery.svg" alt="BigQuery" class="tl-lg" style="height:18px">
+        <img src="logos/notion.svg" alt="Notion" class="tl-lg" style="height:18px">
+        <img src="logos/canva.svg" alt="Canva" class="tl-lg" style="height:16px">
+        <img src="logos/shopify.svg" alt="Shopify" class="tl-lg" style="height:18px">
+        <img src="logos/higgsfield.svg" alt="Higgsfield" class="tl-lg" style="height:16px">
+        <img src="logos/microsoft.svg" alt="Microsoft" class="tl-lg" style="height:16px">
+        <img src="logos/clarity.svg" alt="Clarity" class="tl-lg" style="height:16px">
+        <img src="logos/ozonetell.svg" alt="Ozonetell" class="tl-lg" style="height:16px">
+        <img src="logos/sagepilot.svg" alt="Sagepilot" class="tl-lg" style="height:18px">
+        <img src="logos/clevertap.svg" alt="CleverTap" class="tl-lg" style="height:16px">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section id="gallery">
+  <div class="gl-hd">
+    <span class="gl-label">Life outside the brief</span>
+  </div>
+  <div style="position:relative">
+    <div class="gl-scroll" id="glScroll">
+      <div class="gl-item"><img src="gallery_1.jpg" alt="Beach sunset"></div>
+      <div class="gl-item"><img src="gallery_3.jpg" alt="Sunglasses"></div>
+      <div class="gl-item"><img src="gallery_2.jpg" alt="Infinity pool"></div>
+      <div class="gl-item"><img src="gallery_4.jpg" alt="Mountains"></div>
+      <div class="gl-item"><img src="gallery_6.jpg" alt="Graduation"></div>
+      <div class="gl-item"><img src="gallery_5.jpg" alt="Graduation day"></div>
+    </div>
+    <div class="gl-fade"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="f-top">
+    <div class="f-hl">Let's build<br>something <span>real.</span></div>
+  </div>
+  <div class="f-box">
+    <div class="f-row">
+      <div class="f-item">
+        <div class="f-lbl">Email</div>
+        <a href="mailto:shanubhadada@gmail.com" class="f-val">shanubhadada@gmail.com</a>
+      </div>
+      <div class="f-item">
+        <div class="f-lbl">Phone</div>
+        <a href="tel:+918005579990" class="f-val">+91 80055 79990</a>
+      </div>
+      <div class="f-item">
+        <div class="f-lbl">LinkedIn</div>
+        <a href="https://www.linkedin.com/in/shantanubhadada" target="_blank" class="f-val">shantanubhadada ↗</a>
+      </div>
+      <div class="f-item">
+        <div class="f-lbl">CV</div>
+        <a href="Shantanu_Bhadada_CV.pdf" download class="f-val">Download PDF ↓</a>
+      </div>
+    </div>
+  </div>
+  <div class="f-btm">
+    <span class="f-cp">© 2026 Shantanu Bhadada</span>
+    <span class="f-cp">Built with intent · Gurugram</span>
+  </div>
+</footer>
+
+<script>
+// ── Chapter nav active state ──
+document.querySelectorAll('.chap').forEach(ch => {
+  new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        document.querySelectorAll('.cn').forEach(l =>
+          l.classList.toggle('act', l.dataset.ch === e.target.id));
+      }
+    });
+  }, { threshold: 0.25, rootMargin: '-102px 0px 0px 0px' }).observe(ch);
+});
+
+// ── Nav shadow on scroll ──
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').style.boxShadow =
+    window.scrollY > 1 ? '0 1px 0 rgba(12,11,10,.09)' : 'none';
+}, { passive: true });
+
+// ── Scroll reveal — progressive enhancement ──
+// Elements start VISIBLE. JS hides them, then reveals on scroll.
+// If IntersectionObserver unavailable, everything stays visible.
+(function() {
+  if (!('IntersectionObserver' in window)) return;
+
+  var targets = document.querySelectorAll(
+    '.ncel, .cap, .pc, .val-strip, .cert, .pg, .j-node, .ch-h, .ch-hook, .s-ey, .s-ttl'
+  );
+
+  var obs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (!e.isIntersecting) return;
+      var el = e.target;
+      // Stagger siblings of the same grid type
+      var parent = el.parentElement;
+      var sameClass = el.classList[0];
+      var siblings = Array.from(parent ? parent.children : []).filter(function(c) {
+        return c.classList.contains(sameClass);
+      });
+      var idx = siblings.indexOf(el);
+      el.style.transitionDelay = Math.min(idx, 8) * 55 + 'ms';
+      el.classList.add('revealed');
+      obs.unobserve(el);
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+
+  targets.forEach(function(el) {
+    el.classList.add('will-reveal');
+    obs.observe(el);
+  });
+})();
+
+// ── Gallery drag scroll ──
+(function(){
+  var gl = document.getElementById('glScroll');
+  if(!gl) return;
+  var isDown=false, startX, scrollLeft;
+  gl.addEventListener('mousedown',function(e){isDown=true;startX=e.pageX-gl.offsetLeft;scrollLeft=gl.scrollLeft});
+  gl.addEventListener('mouseleave',function(){isDown=false});
+  gl.addEventListener('mouseup',function(){isDown=false});
+  gl.addEventListener('mousemove',function(e){
+    if(!isDown)return;
+    e.preventDefault();
+    var x=e.pageX-gl.offsetLeft;
+    gl.scrollLeft=scrollLeft-(x-startX)*1.4;
+  });
+})();
+</script>
+</body>
+</html>
